@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "game_build": "2026-12-18",
+  "updated_at": "2026-12-28",
+  "module": "mumad.exe",
+  "constants": {
+    "PLAYER_POINTER_OFFSET": "0x4217F94",
+    "SPEED_POINTER_BASE_OFFSET": "0x4217F94",
+    "PLAYER_TILE_X_OFFSET": "0x3D8",
+    "PLAYER_TILE_Y_OFFSET": "0x3DC",
+    "TILE_X_STATIC_OFFSET": "0x4217F94",
+    "TILE_Y_STATIC_OFFSET": "0x4217F94",
+    "TILE_X_CHAIN_OFFSETS": "0x3D8",
+    "TILE_Y_CHAIN_OFFSETS": "0x3DC",
+
+    "CHAR_POINTER_OFFSET": "0x57E4EE4",
+    "LOCKED_POINTER_OFFSET": "0x57E4EE4",
+    "LOCKED_POINTER_OFFSETS": "0xA0",
+    "CHAR_LEVEL_OFFSET": "0x1A",
+    "CHAR_POINTS_OFFSET": "0x164",
+    "CHAR_STRENGTH_OFFSET": "0x38",
+    "CHAR_AGILITY_OFFSET": "0x3C",
+    "CHAR_VITALITY_OFFSET": "0x40",
+    "CHAR_ENERGY_OFFSET": "0x44",
+
+    "MUMAD_MACRO_ARRAY_OFFSET": "0x422FB10",
+    "MUMAD_MACRO_EXECUTE_OFFSET": "0x985B50",
+    "MUMAD_MACRO_SEND_CHAT_OFFSET": "0x981C10",
+    "MUMAD_MACRO_DISPATCH_OFFSET": "0x982EB0",
+    "MUMAD_MACRO_SUBMIT_OFFSET": "0x26BB80",
+    "MUMAD_MACRO_HOOK_OFFSET": "0x5CEDF8",
+    "MUMAD_MACRO_HOOK_RETURN_OFFSET": "0x5CEDFE",
+    "MUMAD_MACRO_HOOK_EXECUTE_OFFSET": "0x474304",
+    "MUMAD_MACRO_IAT_RVA": "0xF57A1C"
+  },
+  "chains": {
+    "level":            { "module": "mumad.exe", "offset": "0x57E4EE4", "offsets": "0x1A" },
+    "x":                { "module": "mumad.exe", "offset": "0x4217F94", "offsets": "0x3D8" },
+    "y":                { "module": "mumad.exe", "offset": "0x4217F94", "offsets": "0x3DC" },
+    "available_points": { "module": "mumad.exe", "offset": "0x57E4EE4", "offsets": "0x164" },
+    "strength":         { "module": "mumad.exe", "offset": "0x57E4EE4", "offsets": "0x38" },
+    "agility":          { "module": "mumad.exe", "offset": "0x57E4EE4", "offsets": "0x3C" },
+    "vitality":         { "module": "mumad.exe", "offset": "0x57E4EE4", "offsets": "0x40" },
+    "energy":           { "module": "mumad.exe", "offset": "0x57E4EE4", "offsets": "0x44" }
+  }
+}
